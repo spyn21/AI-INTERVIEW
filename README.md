@@ -18,10 +18,6 @@ A full-stack AI interview experience for practicing technical interviews with an
 - Runtime: Bun
 - AI: Google Gemini integration for evaluation
 
-## Screenshot
-
-![AI Interviewer app preview](docs/app-screenshot.svg)
-
 ## Demo checklist
 
 - Verify `bun` is installed and `bun --version` works.
