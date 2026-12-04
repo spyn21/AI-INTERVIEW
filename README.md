@@ -1,4 +1,4 @@
-# AI Interviewer
+# AI Interview – Resume-Aware Interview Platform
 
 A full-stack AI interview experience for practicing technical interviews with an AI-engineer-focused twist. The app collects a GitHub profile, starts a voice-based interview flow, and produces feedback around retrieval, prompt design, and AI-system evaluation.
 
